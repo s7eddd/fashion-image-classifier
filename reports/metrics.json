@@ -1,0 +1,35 @@
+{
+  "test_images": 10000,
+  "models": {
+    "Logistic regression (pixels)": {
+      "test_accuracy": 0.8459,
+      "macro_f1": 0.8449,
+      "parameters": 7850,
+      "train_seconds": 23
+    },
+    "MLP (2 hidden layers)": {
+      "test_accuracy": 0.8932,
+      "macro_f1": 0.8931,
+      "parameters": 235146,
+      "train_seconds": 41
+    },
+    "CNN (augmented)": {
+      "test_accuracy": 0.9113,
+      "macro_f1": 0.9112,
+      "parameters": 140714,
+      "train_seconds": 1438
+    }
+  },
+  "temperature": 0.947,
+  "ece_before": 0.007,
+  "ece_after": 0.0058,
+  "auto_tag": {
+    "target_accuracy": 0.99,
+    "threshold": 0.915,
+    "share_auto_tagged": 0.7287,
+    "accuracy_auto_tagged": 0.9883,
+    "accuracy_sent_to_review": 0.7044
+  },
+  "weakest_class": "Shirt",
+  "top_confusion": "Shirt -> T-shirt/top (107)"
+}
