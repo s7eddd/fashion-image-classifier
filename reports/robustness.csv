@@ -1,0 +1,6 @@
+condition,MLP,CNN
+clean,0.8932,0.9113
+shifted 3 px,0.2718,0.9042
+darker (x0.7),0.8878,0.8991
+noise (sd 0.1),0.8723,0.6716
+mirrored,0.6595,0.9124
