@@ -1,0 +1,4 @@
+model,test_accuracy,macro_f1,parameters,train_seconds
+Logistic regression (pixels),0.8459,0.8449,7850,23
+MLP (2 hidden layers),0.8932,0.8931,235146,41
+CNN (augmented),0.9113,0.9112,140714,1438
