@@ -1,0 +1,7 @@
+true,predicted,count
+Shirt,T-shirt/top,107
+T-shirt/top,Shirt,98
+Shirt,Coat,87
+Pullover,Shirt,56
+Shirt,Pullover,53
+Pullover,Coat,49
