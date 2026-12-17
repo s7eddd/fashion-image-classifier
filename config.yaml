@@ -1,0 +1,14 @@
+data:
+  dir: data
+  base_url: https://raw.githubusercontent.com/zalandoresearch/fashion-mnist/master/data/fashion/
+  validation_size: 6000
+  random_state: 42
+
+train:
+  epochs: 20
+  batch_size: 128
+  learning_rate: 0.002
+  augment: true            # random shifts, zoom and horizontal flips
+
+auto_tag:
+  target_accuracy: 0.99    # accuracy required for items tagged without a human
